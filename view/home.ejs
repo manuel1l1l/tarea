@@ -1,0 +1,22 @@
+<%- include('templates/header') %>
+
+  <h1 class="text-primary">Inicio</h1>
+  <p>Bienvenido a la página principal.</p>
+
+  <h5>Lista de artistas</h5>
+  <ul>
+    <% artistas.forEach(artista => { %>
+      <li><%= artista %></li>
+    <% }) %>
+  </ul>
+
+  <div class="card mt-4" style="width: 20rem;">
+    <div class="card-header bg-dark text-white">Artistas</div>
+    <ul class="list-group list-group-flush">
+      <% artistas.forEach(artista => { %>
+        <li class="list-group-item"><%= artista %></li>
+      <% }) %>
+    </ul>
+  </div>
+
+<%- include('templates/footer') %>

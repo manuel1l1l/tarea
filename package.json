@@ -1,0 +1,14 @@
+{
+  "name": "tarea2",
+  "version": "1.0.0",
+  "description": "Aplicación Express con EJS",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}
+
